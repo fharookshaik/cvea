@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# RAG data
+data/advisories/chroma/
+
+# Generated reports
+*.cvea-report.*
+reports/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing temp
+cvea_test_*/
+
+# Env
+.env
+.env.local
+
+
+
+.ruff_cache/
