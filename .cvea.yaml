@@ -1,0 +1,13 @@
+testing:
+  enabled: true
+  docker:
+    timeout: 300
+    memory_limit: 2g
+    cpu_limit: 2
+    network: true
+    cleanup: true
+
+llm:
+  provider: openrouter
+  model: minimax/minimax-m2.5:free
+  base_url: null
